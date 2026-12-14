@@ -4,126 +4,104 @@
 ! author: Abenezer
 ! homepage: https://github.com/aben-adr/telescope
 
-! NOT GROUPED
-$boost=5,site=clang.llvm.org
-$boost=5,site=llvm.org
+! name: Two Piece
+! description: Prioritizes domains popular with.... me.
+! author: Abenezer
+! public: true
+! homepage: https://github.com/aben-adr/two_piece
+! avatar: #D8884B
+
+
+! Specifications
+/reference^$boost=8,site=doc.rust-lang.org
+/rfcs^$boost=7,site=rust-lang.github.io
+/en-us/cpp^$boost=7,site=learn.microsoft.com
+/documentation/master^$boost=6,site=ziglang.org
+/ref/spec^$boost=6,site=go.dev
+/3^$boost=4,site=docs.python.org
+$boost=4,site=html.spec.whatwg.org
+*spec.whatwg.org^$boost=2
+$boost=5,site=cppreference.net
+
+!! Language
+$boost=5,/std^,site=doc.rust-lang.org
+$boost=5,|https://go.dev/ref/spec^
+$boost=4,site=janet-lang.org
+
+
+! Platform, Library, ... Documentation
+$boost=6,site=developer.mozilla.org
+$boost=6,site=learn.microsoft.com
+$boost=6,site=git.kernel.org
+$boost=6,site=wiki.osdev.org
 $boost=5,site=doc.rust-lang.org
-$boost=5,site=docs.rs
-$boost=5,site=crates.io
-$boost=5,site=lib.rs
-$boost=4,site=users.rust-lang.org
-$boost=5,site=rust-lang.github.io
-$boost=3,site=rust-lang-nursery.github.io
-$boost=1,site=this-week-in-rust.org
-
-! programming languages, official.
-$boost=10,site=typescriptlang.org
-$boost=10,site=docs.deno.com
-$boost=6,site=swift.org
-$boost=5,site=elixir-lang.org
-$boost=5,site=julialang.org
-$boost=6,site=dart.dev
-$boost=8,site=beta.docs.nodejs.org
-$boost=8,site=api.dart.dev
-/docs/latest/api^$boost=8,site=nodejs.org
-/learn^$boost=8,site=nodejs.org
-/learn^$boost=8,site=dev.java
-/ref^$boost=10,site=go.dev
-/docs^$boost=10,site=kotlinlang.org
-/3^$boost=10,site=docs.python.org
-/grammar^$boost=10,site=kotlinlang.org
-/javase/specs^$boost=10,site=docs.oracle.com
-
-! idk....
-$boost=10,site=docs.kernel.org
-$boost=7,site=docs.oracle.com
-$boost=7,site=learn.microsoft.com
-$boost=6,site=unicode.org
-$boost=10,site=web.dev
-$boost=10,site=developer.mozilla.org
-/api/core/kotlin-stdlib^$boost=10,site=kotlinlang.org
-/api/kotlinx-io^$boost=10,site=kotlinlang.org
-/docs/multiplatform^$boost=10,site=kotlinlang.org
-/Public^$boost=6,site=unicode.org
-/windows/win32^$boost=10,site=learn.microsoft.com
-
-! supplemental documentation / learning
-$boost=7,site=wiki.archlinux.org
-$boost=7,site=docs.brew.sh
-$boost=7,site=kernelnewbies.org
-$boost=7,site=foldoc.org
-$boost=10,site=elixir.bootlin.com
-$boost=4,site=acm.org
-/wiki^$boost=8,site=wikipedia.org
-/dads^$boost=7,site=xlinux.nist.gov
-/KernelGlossary^$boost=7,site=kernelnewbies.org
-/man^$boost=7,site=man.archlinux.org
-/protocols^$boost=6,site=wayland.app
-
-! source code
-$boost=5,site=git.kernel.org
-/documentation/master/std^$boost=7,site=ziglang.org
-/ziglang/zig/pulls^$boost=3,site=codeberg.org
-/ziglang/zig/issues^$boost=3,site=codeberg.org
-/cmake/help/latest^$boost=3,site=cmake.org
-/docs^$boost=3,site=git-scm.com
-
-! Find stuff
-$boost=1,site=github.com
-$boost=3,site=formulae.brew.sh
-/packages^$boost=3,site=archlinux.org
+$boost=5,site=man.freebsd.org
+docs.vulkan.org/spec/latest^$boost=5,site=docs.vulkan.org
+/documentation/master/std^$boost=6,site=ziglang.org
+$boost=5,site=developer.chrome.com
+$boost=5,site=llvm.org
+/docs^$boost=4,site=kotlinlang.org
+$boost=5,site=www.arm.com
+$boost=5,site=support.arm.com
+/learn^$boost=5,site=vulkan.org
+/manual/nixos/*/options^$boost=5,site=nixos.org
+/manual/nixpkgs^$boost=5,site=nixos.org
+/docs/CommandGuide^$boost=4,site=llvm.org
+$boost=4,site=ocaml.org
+$boost=4,site=cplusplus.com
+$boost=4,site=devdocs.io
+$boost=4,site=docs.vulkan.org
+$boost=4,site=rust.docs.kernel.org
+$boost=4,site=man.archlinux.org
+/docs/extensions$boost=4,site=developer.chrome.com
+$boost=4,site=docs.freebsd.org
+$boost=3,site=go.dev
+$boost=3,site=developer.chrome.com
 /packages^$boost=3,site=aur.archlinux.org
+$boost=3,site=support.apple.com
+$boost=3,site=wiki.archlinux.org
+$boost=3,site=www.khronos.org
+$boost=3,site=registry.khronos.org
+/manpages/*/man*^$boost=2,site=manpages.ubuntu.com
+$boost=3,site=manpages.debian.org
+$boost=2,site=formulae.brew.sh
 
-! Software documentation 
-$boost=3,site=postgresql.org
-$boost=3,site=graalvm.org
 
-! Activites
-$boost=9,site=leetcode.com
+! protocols & hallmonitors
+/protocols^$boost=4,site=wayland.app
+$boost=4,site=wayland.freedesktop.org
+$boost=4,site=specifications.freedesktop.org
+/info^$boost=4,site=www.rfc-editor.org
 
-! CS blogs, news ...
-$boost=1,site=lwn.net
-$boost=1,site=devblogs.microsoft.com
-$boost=1,site=blogs.oracle.com
-$boost=1,site=blog.rust-lang.org
-$boost=1,site=blog.golang.org
-$boost=1,site=blog.janestreet.com
-$boost=1,site=github.blog
-$boost=1,site=opensource.googleblog.com
-$boost=1,site=blog.chromium.org
-$boost=1,site=blog.servo.org
-/blog^$boost=3,site=brave.com
-/en/blog^$boost=4,site=nodejs.org
-/news^$boost=4,site=dev.java
-/java^$boost=5,site=blogs.oracle.com
-/developers^$boost=5,site=blogs.oracle.com
-/security^$boost=6,site=blogs.oracle.com
 
-! stuff
-$boost=1,site=forbes.com
-$boost=1,site=investopedia.com
-$boost=1,site=chicagotribune.com
+! Packages & Source-Code
+$boost=4,site=crates.io
+/packages^$boost=3,site=archlinux.org
+$boost=2,site=codeberg.org
+$boost=2,site=sourceforge.net
+$boost=2,site=github.com
+$boost=2,site=source.android.com
+$boost=2,site=cs.android.com
 
-! noise
-$downrank=2,site=dev.to
-$downrank=2,site=new.ycombinator.com
-$downrank=2,site=stackoverflow.com
-$downrank=2,site=news.ycombinator.com
-$downrank=2,site=lobste.rs
-$downrank=3,site=linkedin.com
-$downrank=3,site=medium.com
 
-! Freedom
-$discard,site=coursera.org
-$discard,site=wikihow.com
-$downrank,site=medium.com
-$discard,site=quora.com
-$discard,site=yelp.com
-$discard,site=itsfoss.com
-$discard,site=reddit.com
-$discard,site=superuser.com
-$discard,site=pcmag.com
-$discard,site=pcmag.com
-$discard,site=facebook.com
-$discard,site=coursehero.com
-$discard,site=helpdeskgeek.com
+! Documentation for "relevant" Software
+/software/systemd/man^$boost=5,site=freedesktop.org
+$boost=3,site=zsh.sourceforge.io
+$boost=2,site=mesonbuild.com
+$boost=3,site=docs.docker.com
+$boost=3,site=www.gnu.org,/software/emacs/manual^
+$boost=3,|https://neovim.io/doc^
+/manual/nix^$boost=3,site=nix.dev
+/docs^$boost=2,site=zed.dev
+
+
+! Utilities
+/en-us/research/publication^$boost=6,site=www.microsoft.com
+$boost=6,site=codebrowser.dev
+$boost=3,site=fontpair.co
+$boost=3,site=godbolt.org
+$boost=3,site=lldb.llvm.org
+/us/dictionary/english^$boost=3,site=dictionary.cambridge.org
+
+
+! Blogs & Social
