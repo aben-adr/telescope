@@ -4,14 +4,6 @@
 ! author: Abenezer
 ! homepage: https://github.com/aben-adr/telescope
 
-! name: Two Piece
-! description: Prioritizes domains popular with.... me.
-! author: Abenezer
-! public: true
-! homepage: https://github.com/aben-adr/two_piece
-! avatar: #D8884B
-
-
 ! Specifications
 /reference^$boost=8,site=doc.rust-lang.org
 /rfcs^$boost=7,site=rust-lang.github.io
@@ -89,7 +81,8 @@ $boost=2,site=cs.android.com
 $boost=3,site=zsh.sourceforge.io
 $boost=2,site=mesonbuild.com
 $boost=3,site=docs.docker.com
-$boost=3,site=www.gnu.org,/software/emacs/manual^
+/software/emacs^$boost=3,site=www.gnu.org
+!$boost=3,site=www.gnu.org,/software/emacs/manual^
 $boost=3,|https://neovim.io/doc^
 /manual/nix^$boost=3,site=nix.dev
 /docs^$boost=2,site=zed.dev
